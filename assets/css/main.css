@@ -459,6 +459,53 @@ code.type-code,
 
 .problem-list code.type-code { margin-right: 0.15rem; }
 
+.doc .shell.wide { max-width: var(--wide); }
+
+.table-scroll {
+  margin: 2rem 0 0;
+  overflow-x: auto;
+  background: var(--surface);
+  border-radius: 0.75rem;
+  box-shadow: var(--shadow-sm), 0 0 0 1px var(--ring);
+}
+
+.table-scroll:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+
+.guide-table {
+  width: 100%;
+  min-width: 60rem;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.guide-table caption { text-align: left; padding: 0.75rem; font-weight: 700; }
+
+.guide-table th,
+.guide-table td {
+  padding: 0.6rem 0.75rem;
+  border-top: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.guide-table thead th { background: var(--canvas); font-size: 0.8rem; border-top: 0; }
+
+.guide-table th[scope="rowgroup"] { background: var(--brand-soft); color: var(--brand-deep); }
+
+.guide-table code {
+  font-family: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace;
+  font-size: 0.8rem;
+  overflow-wrap: anywhere;
+}
+
+.guide-table td:nth-child(-n+3) { min-width: 11rem; }
+
+.guide-table .commands { margin: 0; padding-left: 1rem; }
+
+.guide-table .muted { color: var(--muted); }
+
+.guide-table tr:target { background: var(--violet-soft); }
+
 .meta {
   margin: 0;
   color: var(--muted);
