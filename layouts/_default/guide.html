@@ -4,48 +4,14 @@
     <header class="doc-head">
       <h1>{{ .Title }}</h1>
     </header>
-    <div class="prose">{{ .Content }}</div>
+    {{- range .Params.anchors }}
+    {{- if ne (strings.Count (printf `id="%s"` .) $.Content) 1 }}{{ errorf "guide %s: anchor %q must appear exactly once" $.File.Path . }}{{ end }}
+    {{- end }}
     <nav class="toc" aria-labelledby="toc-title">
       <h2 id="toc-title">Indhold</h2>
-      <ul>
-        {{- range .Params.processes }}
-        <li>{{ .title }}
-          <ul>
-            {{- range .screens }}
-            <li><a href="#{{ .slug }}">{{ .title }}</a></li>
-            {{- end }}
-          </ul>
-        </li>
-        {{- end }}
-      </ul>
+      {{ .TableOfContents }}
     </nav>
-    {{- $guide := site.GetPage "/guide" }}
-    {{- range $i, $process := .Params.processes }}
-    <section aria-labelledby="process-{{ $i }}">
-      <h2 id="process-{{ $i }}">{{ $process.title }}</h2>
-      {{- range $process.screens }}
-      <section id="{{ .slug }}" class="screen" aria-labelledby="{{ .slug }}-title">
-        <h3 id="{{ .slug }}-title">{{ .title }}</h3>
-        <p class="meta">Sti <code>{{ .path }}</code> · Rolle: {{ .role }}</p>
-        <p>{{ .summary }}</p>
-        <h4>Kommandoer</h4>
-        <ul>
-          {{- range .commands }}
-          <li>{{ . }}</li>
-          {{- end }}
-        </ul>
-        {{- $title := .title }}
-        {{- with .screenshot }}
-        {{- $img := $guide.Resources.Get (printf "screenshots/%s.webp" .) }}
-        {{- if not $img }}{{ errorf "guide: screenshot %q not found" . }}{{ end }}
-        <figure>
-          <a href="{{ $img.RelPermalink }}"><img src="{{ $img.RelPermalink }}" alt="Skærmbillede: {{ $title }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy" decoding="async"></a>
-        </figure>
-        {{- end }}
-      </section>
-      {{- end }}
-    </section>
-    {{- end }}
+    <div class="prose">{{ .Content }}</div>
     <p class="back"><a href="{{ "/" | relLangURL }}">← Tilbage til forsiden</a></p>
   </div>
 </article>

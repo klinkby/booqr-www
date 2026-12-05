@@ -489,38 +489,21 @@ code.type-code,
 .toc h2 { margin: 0 0 0.5rem; font-size: 1rem; }
 .toc ul { margin-bottom: 0; }
 
-.toc ul ul { margin: 0.25rem 0 0.5rem; }
+/* Guide: screenshots keep their natural width, never upscaled. */
+.prose figure { margin: 1rem 0 1.5rem; }
 
-.screen {
-  margin-top: 1.5rem;
-  padding-top: 1rem;
-  border-top: 1px solid var(--line);
-}
-
-.screen:target { background: var(--brand-soft); }
-
-.screen h3 { margin: 0 0 0.3em; font-size: 1rem; font-weight: 700; }
-.screen h4 { margin: 1rem 0 0.3em; font-size: 0.9rem; }
-.screen ul { margin: 0; padding-left: 1.25rem; }
-
-.screen code {
-  font-family: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace;
-  font-size: 0.85rem;
-  overflow-wrap: anywhere;
-}
-
-.screen figure { margin: 1rem 0 0; }
-
-.screen img {
+.prose figure img {
   display: block;
   max-width: 100%;
   height: auto;
-  max-height: 28rem;
-  object-fit: cover;
-  object-position: top;
   border-radius: 0.75rem;
   box-shadow: var(--shadow-sm), 0 0 0 1px var(--ring);
 }
+
+/* Landing spot of an app deep link: the heading or the step that holds the anchor. */
+.prose h2:target,
+.prose h3:target,
+.prose :has(> span:target) { background: var(--brand-soft); }
 
 /* Footer. */
 .site-footer {

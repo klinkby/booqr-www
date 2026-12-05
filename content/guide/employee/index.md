@@ -3,102 +3,59 @@ title: Vejledning for medarbejdere
 description: 'Vejledning til booqr-appen for medarbejdere: planlægning af ledige tider og kontakter.'
 layout: guide
 draft: false
-processes:
-- title: Planlægning
-  screens:
-  - title: Plan
-    path: /admin/plan
-    slug: admin-plan
-    role: Medarbejder
-    summary: Du ser ugens ledige tider; den valgte medarbejders aftaler vises i blåt. Du kan skifte medarbejder og uge, gå til i dag og udvide dagen med seks timer.
-    screenshot: admin-plan-appointments-overlay
-    commands:
-    - Vælg medarbejder at vise
-    - Forrige uge
-    - Næste uge
-    - I dag
-    - Udvid timer (+6t)
-    - tasterne p/n/t
-  - title: Opret ledig tid
-    path: /admin/plan
-    slug: admin-plan-create-vacancy
-    role: Medarbejder
-    summary: Du klikker på et tomt tidsrum, justerer det ved at trække og opretter en ledig tid. Overlap på samme lokation slås sammen, og tiden kan aldrig ligge over en booking.
-    screenshot: admin-plan-create-vacancy
-    commands:
-    - Opret ledig tid
-    - Annuller
-  - title: Ledig tid
-    path: /admin/plan
-    slug: admin-plan-view-vacancy
-    role: Medarbejder
-    summary: Du ser detaljerne for en ledig tid i planen og kan slette den. Er tiden booket, kan du ikke slette den; annuller først bookingen, og slet derefter den ledige tid.
-    screenshot: admin-plan-view-vacancy
-    commands:
-    - Slet
-    - Annuller
-  - title: Aftaledetaljer
-    path: /admin/plan
-    slug: admin-plan-appointment-details
-    role: Medarbejder
-    summary: Her ser du kundens kontaktoplysninger og eventuel note til en aftale. Du kan duplikere, ombooke eller annullere bookingen, og som medarbejder er du ikke bundet af 24-timersgrænsen, der gælder kunder.
-    screenshot: admin-plan-appointment-menu-open
-    commands:
-    - Dupliker booking
-    - Ombook
-    - Annuller booking
-    - Luk
-- title: Kontakter
-  screens:
-  - title: Kontakter
-    path: /admin/contacts
-    slug: admin-contacts
-    role: Medarbejder
-    summary: Du søger efter navn og filtrerer kontakter på rolle. Fra listen kan du booke, rette og oprette kontakter; admin kan også slette. Et klik på navnet viser kontaktens kommende aftaler.
-    screenshot: admin-contacts
-    commands:
-    - Opret kontakt
-    - Skift kontaktfiltre
-    - Søg efter navn
-    - Rolle
-    - Book
-    - Rediger
-    - Slet (admin)
-    - Forrige
-    - Næste
-  - title: Opret kontakt
-    path: /admin/contacts/new
-    slug: admin-contacts-new
-    role: Medarbejder
-    summary: Du opretter en ny kontakt, så du som medarbejder kan booke tid på kundens vegne. Udfyld oplysningerne og vælg Opret, eller fortryd med Annuller, hvis du ikke vil gemme kontakten.
-    screenshot: admin-contacts-new
-    commands:
-    - Opret
-    - Annuller
-  - title: Rediger kontakt
-    path: /admin/contacts/{id}
-    slug: admin-contacts-edit
-    role: Medarbejder
-    summary: Du retter en kontakts oplysninger og gemmer dem med Opdater, eller dropper ændringerne med Annuller. E-mailadressen vises som et link og kan ikke redigeres her.
-    screenshot: admin-contacts-edit
-    commands:
-    - Opdater
-    - Annuller
-  - title: Kommende aftaler
-    path: /admin/contacts/{id}/bookings
-    slug: admin-contact-bookings
-    role: Medarbejder
-    summary: Du ser en kontakts kommende aftaler fra nu og frem i en kalender. Herfra kan du booke tid for kontakten, duplikere, ombooke eller annullere en aftale og bladre mellem år.
-    screenshot: admin-contact-bookings
-    commands:
-    - Book
-    - Dupliker booking
-    - Ombook
-    - Annuller booking
-    - Forrige år
-    - Næste år
+anchors: [admin-plan, admin-plan-create-vacancy, admin-plan-view-vacancy, admin-plan-appointment-details, admin-contacts, admin-contacts-new, admin-contacts-edit, admin-contact-bookings]
 ---
 
-Denne vejledning er til medarbejdere og administratorer. Alt det, der står i [vejledningen for kunder](/guide/), gælder også for dig.
+Her lærer du at styre planen og dine kunder. Alt i [vejledningen for kunder](/guide/) gælder også for dig. Er du administrator? Se [vejledning for administratorer](/guide/admin/) om ydelser, lokationer, roller og administration.
 
-Er du administrator? Se [vejledning for administratorer](/guide/admin/) om ydelser, lokationer, roller og administration.
+## Din uge i planen {#admin-plan}
+
+Under **Plan** ser du ugens ledige tider. Den valgte medarbejders aftaler vises i blåt.
+
+- Vælg **Vælg medarbejder at vise** for at se en anden medarbejders uge.
+- Brug **Forrige uge** og **Næste uge** til at bladre, og **I dag** for at springe til i dag.
+- Vælg **Udvid timer (+6t)** for at gøre dagen seks timer længere.
+
+![Ugeplanen med ledige tider og en medarbejders aftaler i blåt](admin-plan-appointments-overlay)
+
+## Gør tider ledige
+
+Her opretter du ledige tider, som kunderne kan bestille.
+
+1. {{< anchor "admin-plan-create-vacancy" >}}Klik på et tomt tidsrum i planen og justér det ved at trække.
+2. Vælg **Opret ledig tid**. Vil du ikke gemme, vælger du **Annuller**.
+
+Overlapper den nye tid en ledig tid på samme lokation, slås de sammen. En ledig tid kan aldrig ligge over en booking.
+
+{{< anchor "admin-plan-view-vacancy" >}}Klik på en ledig tid for at se detaljerne. Her kan du vælge **Slet**. Er tiden booket, kan du ikke slette den. Annuller først bookingen, og slet derefter den ledige tid.
+
+![Formularen til at oprette en ledig tid, hvor tidsrummet er markeret i planen](admin-plan-create-vacancy)
+
+## Book for en kunde
+
+Du kan bestille en tid på en kundes vegne. Vælg **Book** ud for kunden under **Kontakter**, eller på kundens side med kommende aftaler. Du bruger de samme skridt som en kunde, når du vælger ydelse, dag og tid og bekræfter. Findes kunden ikke endnu, opretter du først kunden, se [Find og ret en kunde](#admin-contacts).
+
+## Flyt eller aflys en kundes tid
+
+1. {{< anchor "admin-plan-appointment-details" >}}Klik på aftalen i planen. Du ser kundens kontaktoplysninger og en eventuel note.
+2. Vælg **Ombook** for at flytte den, **Annuller booking** for at aflyse den, eller **Dupliker booking** for at bestille samme ydelse til kunden igen.
+3. Vælg **Luk**, når du er færdig.
+
+Som medarbejder er du ikke bundet af 24-timersgrænsen, som gælder kunder.
+
+![En aftale i planen med menuen åben: Dupliker booking, Ombook og Annuller booking](admin-plan-appointment-menu-open)
+
+## Find og ret en kunde {#admin-contacts}
+
+Under **Kontakter** finder du dine kunder.
+
+- Skriv i **Søg efter navn**, eller vælg **Skift kontaktfiltre** og filtrér på **Rolle**.
+- Bladr med **Forrige** og **Næste**.
+- Vælg **Book** for at bestille en tid for kunden.
+- Admin kan også vælge **Slet**.
+
+1. {{< anchor "admin-contacts-new" >}}Vil du oprette en ny kunde, vælger du **Opret kontakt**, udfylder oplysningerne og vælger **Opret**. Så kan du booke tid for kunden. Fortryd med **Annuller**.
+2. {{< anchor "admin-contacts-edit" >}}Vil du rette en kunde, vælger du **Rediger**, retter oplysningerne og vælger **Opdater**. Vil du ikke gemme, vælger du **Annuller**. E-mailadressen kan ikke redigeres.
+3. {{< anchor "admin-contact-bookings" >}}Klik på kundens navn for at se kommende aftaler fra nu og frem i en kalender. Her kan du booke, duplikere, ombooke eller annullere en aftale og bladre mellem år.
+
+![Kontaktlisten med søgefelt, filtre og knapper til at booke og rette en kunde](admin-contacts)

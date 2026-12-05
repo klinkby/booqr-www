@@ -1,0 +1,7 @@
+{{- /* Guide screenshots: ![alt](name) resolves to content/guide/screenshots/name.webp. */ -}}
+{{- $img := (site.GetPage "/guide").Resources.Get (printf "screenshots/%s.webp" .Destination) -}}
+{{- if not $img }}{{ errorf "guide: screenshot %q not found" .Destination }}{{ end -}}
+{{- if .IsBlock }}<figure>
+  <a href="{{ $img.RelPermalink }}"><img src="{{ $img.RelPermalink }}" alt="{{ .PlainText }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy" decoding="async"></a>
+</figure>
+{{- else }}{{ errorf "guide: image %q must be on its own line" .Destination }}{{ end -}}
