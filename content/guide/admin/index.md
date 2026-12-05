@@ -3,104 +3,60 @@ title: Vejledning for administratorer
 description: 'Vejledning til booqr-appen for administratorer: roller, ydelser, lokationer, log og sikkerhedskopi.'
 layout: guide
 draft: false
-processes:
-- title: Kontakter
-  screens:
-  - title: Skift rolle
-    path: /admin/contacts/{id}
-    slug: admin-contacts-edit-change-role
-    role: Admin
-    summary: Som admin ændrer du en kontakts rolle. Kontakten bliver logget ud på alle enheder. Du kan ikke nedgradere en med fremtidige kalenderposter og heller ikke ændre din egen rolle.
-    screenshot: admin-contacts-edit-change-role
-    commands:
-    - Skift rolle
-    - Annuller
-- title: Ydelser
-  screens:
-  - title: Ydelser
-    path: /admin/services
-    slug: admin-services
-    role: Admin
-    summary: Som admin ser du klinikkens ydelser i en liste. Du kan oprette en ny ydelse, rette en eksisterende eller slette en, du ikke længere tilbyder.
-    screenshot: admin-services
-    commands:
-    - Opret ydelse
-    - Rediger
-    - Slet
-  - title: Opret ydelse
-    path: /admin/services/new
-    slug: admin-services-new
-    role: Admin
-    summary: Du opretter en ny ydelse ved at udfylde navn, varighed og beskrivelse og vælge de medarbejdere, der udfører den. Gem med Opret, eller fortryd med Annuller.
-    screenshot: admin-services-new
-    commands:
-    - Opret
-    - Annuller
-  - title: Rediger ydelse
-    path: /admin/services/{id}
-    slug: admin-services-edit
-    role: Admin
-    summary: Du ændrer en eksisterende ydelses navn, varighed, beskrivelse eller medarbejdere. Gem ændringerne med Opdater, eller vend tilbage til listen uden at gemme ved at vælge Annuller.
-    screenshot: admin-services-edit
-    commands:
-    - Opdater
-    - Annuller
-- title: Lokationer
-  screens:
-  - title: Lokationer
-    path: /admin/locations
-    slug: admin-locations
-    role: Admin
-    summary: Som admin ser du klinikkens lokationer i en liste, som du kan bladre i. Du kan oprette en ny lokation, rette en eksisterende eller slette en lokation, du ikke bruger.
-    screenshot: admin-locations-menu-open
-    commands:
-    - Opret lokation
-    - Rediger
-    - Slet
-    - Forrige
-    - Næste
-  - title: Opret lokation
-    path: /admin/locations/new
-    slug: admin-locations-new
-    role: Admin
-    summary: Du opretter en ny lokation ved at udfylde oplysningerne i formularen. Gem lokationen med Opret, eller fortryd med Annuller, hvis du ikke vil tilføje den til klinikkens liste.
-    screenshot: admin-locations-new
-    commands:
-    - Opret
-    - Annuller
-  - title: Rediger lokation
-    path: /admin/locations/{id}
-    slug: admin-locations-edit
-    role: Admin
-    summary: Du retter en eksisterende lokations oplysninger i formularen. Gem ændringerne med Opdater, eller vend tilbage til listen uden at ændre noget ved at vælge Annuller.
-    screenshot: admin-locations-edit
-    commands:
-    - Opdater
-    - Annuller
-- title: Administration
-  screens:
-  - title: Log
-    path: /admin/log
-    slug: admin-log
-    role: Admin
-    summary: Som admin ser du, hvem der har oprettet, ændret eller slettet hvad, også eksport og import. Du vælger en startdato, bladrer mellem siderne og følger en bruger til kontakten.
-    screenshot: admin-log
-    commands:
-    - Fra
-    - Forrige
-    - Næste
-    - Bruger (link til kontakt)
-  - title: Sikkerhedskopi
-    path: /profile
-    slug: profile-restore-backup
-    role: Admin
-    summary: Som admin henter du organisationens sikkerhedskopi, som kun rummer kommende bookinger. Ved gendannelse viser et eksempel først, hvad der oprettes, matches og springes over; eksisterende data bevares.
-    screenshot: profile-restore-backup
-    commands:
-    - Download organisationens sikkerhedskopi
-    - Gendan sikkerhedskopi (avanceret)
-    - Annuller
-    - Gendan
+anchors: [admin-contacts-edit-change-role, admin-services, admin-services-new, admin-services-edit, admin-locations, admin-locations-new, admin-locations-edit, admin-log, profile-restore-backup]
 ---
 
-Denne vejledning er kun til administratorer. Alt det, der står i [vejledningen for medarbejdere](/guide/employee/) og [vejledningen for kunder](/guide/), gælder også for dig.
+Denne vejledning er kun til administratorer. Alt i [vejledningen for medarbejdere](/guide/employee/) og [vejledningen for kunder](/guide/) gælder også for dig.
+
+## Giv en medarbejder adgang {#admin-contacts-edit-change-role}
+
+Du bestemmer, hvad hver person må, ved at give vedkommende en rolle.
+
+1. Gå til **Kontakter** og vælg **Rediger** ud for personen.
+2. Vælg **Skift rolle** og bekræft.
+
+Personen bliver logget ud på alle enheder. Du kan ikke gøre en person med fremtidige kalenderposter til kunde, og du kan ikke ændre din egen rolle.
+
+![Redigering af en kontakt med dialogen Skift rolle åben](admin-contacts-edit-change-role)
+
+## Ydelser {#admin-services}
+
+Under **Ydelser** ser du klinikkens ydelser i en liste.
+
+1. {{< anchor "admin-services-new" >}}Vil du oprette en ny ydelse, vælger du **Opret ydelse**. Udfyld navn, varighed og beskrivelse, og vælg de medarbejdere, der udfører den. Gem med **Opret**.
+2. {{< anchor "admin-services-edit" >}}Vil du rette en ydelse, vælger du **Rediger**, ændrer navn, varighed, beskrivelse eller medarbejdere og gemmer med **Opdater**.
+3. Vil du fjerne en ydelse, du ikke længere tilbyder, vælger du **Slet**.
+
+Vil du ikke gemme dine ændringer, vælger du **Annuller**.
+
+![Formularen til at rette en ydelse med navn, varighed, beskrivelse og medarbejdere](admin-services-edit)
+
+## Lokationer {#admin-locations}
+
+Under **Lokationer** ser du klinikkens lokationer i en liste, som du kan bladre i med **Forrige** og **Næste**.
+
+1. {{< anchor "admin-locations-new" >}}Vil du oprette en ny lokation, vælger du **Opret lokation**, udfylder formularen og gemmer med **Opret**.
+2. {{< anchor "admin-locations-edit" >}}Vil du rette en lokation, vælger du **Rediger**, retter oplysningerne og gemmer med **Opdater**.
+3. Vil du fjerne en lokation, du ikke bruger, vælger du **Slet**.
+
+Vil du ikke gemme dine ændringer, vælger du **Annuller**.
+
+![Formularen til at rette en lokations oplysninger](admin-locations-edit)
+
+## Se hvem der har ændret hvad {#admin-log}
+
+Under **Log** ser du, hvem der har oprettet, ændret eller slettet hvad, også eksport og import. Vælg en startdato i **Fra**, bladr med **Forrige** og **Næste**, og følg en **Bruger** til kontakten.
+
+![Loggen med dato, bruger, handling og enhed](admin-log)
+
+## Sikkerhedskopi {#profile-restore-backup}
+
+Under **Min profil** kan du hente organisationens sikkerhedskopi. Den rummer kun kommende bookinger.
+
+1. Vælg **Download organisationens sikkerhedskopi** for at hente den.
+2. Vælg **Gendan sikkerhedskopi (avanceret)** for at lægge en kopi tilbage. Et eksempel viser først, hvad der oprettes, matches og springes over.
+3. Vælg **Gendan** for at gennemføre, eller **Annuller** for at stoppe.
+
+Eksisterende data bevares.
+
+![Min profil med knapperne til at hente og gendanne sikkerhedskopi](profile-restore-backup)

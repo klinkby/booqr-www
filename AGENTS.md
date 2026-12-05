@@ -43,7 +43,7 @@ Hugo **extended** 0.165+. Own templates under `layouts/` — no external theme.
 | --- | --- |
 | `content/_index.md` | Front page copy + front matter |
 | `content/problems/` | RFC 7807 error-type explanations (Danish) |
-| `content/guide/` | App user guide in three role pages — `_index.md` (customer, `/guide/`), `employee/` and `admin/` (none in any menu), each linking down to the lower role: `processes` front matter renders per-screen sections with inline screenshots via `layouts/_default/guide.html`; `screenshots/` are copies of booqr-app `e2e/screenshots/*.webp` (missing file fails the build) |
+| `content/guide/` | App user guide in three role pages — `_index.md` (customer, `/guide/`), `employee/` and `admin/` (none in any menu), each linking down to the lower role. Plain Markdown task-based body rendered by `layouts/_default/guide.html` (`.TableOfContents`). The app deep-links to ids: put them on headings (`## Titel {#id}`) or on steps via `{{< anchor "id" >}}`; list them all in front matter `anchors:` — the build fails if one is missing or duplicated. Screenshots: `![alt](name)` on its own line, resolved from `screenshots/name.webp` (copies of booqr-app `e2e/screenshots/guide/*.webp`; missing file fails the build) |
 | `layouts/` | Own templates (`404.html` is the GitHub Pages 404); `partials/header.html` is the sticky site header + skip link, `partials/mailto.html` builds the invite mailto; `hero_highlight` front matter renders the gradient phrase of the h1 |
 | `layouts/partials/icon.html` + `assets/icons/` | Inline Heroicons (outline, MIT, `LICENSE` alongside); front-matter `icon:` is the file name without `.svg` |
 | `static/fonts/` | Self-hosted Nunito Variable (latin) + `OFL.txt` |
