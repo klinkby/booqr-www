@@ -45,9 +45,9 @@ Vil du ikke gemme dine ændringer, vælger du **Annuller**.
 
 ## Se hvem der har ændret hvad {#admin-log}
 
-Under **Log** ser du, hvem der har oprettet, ændret eller slettet hvad, også eksport og import. Vælg en startdato i **Fra**, bladr med **Forrige** og **Næste**, og følg en **Bruger** til kontakten.
+Under **Log** ser du, hvem der har oprettet, ændret eller slettet hvad, også rolleskift, eksport og import. Vælg en startdato i **Fra**, og bladr med **Forrige** og **Næste**. Hver linje viser **Tid**, **Handling**, **Entitet** og **Bruger**. Vælg en bruger for at åbne kontakten. Er entiteten en kontakt, en ydelse eller en lokation, kan du også vælge den og åbne den.
 
-![Loggen med dato, bruger, handling og enhed](admin-log)
+![Loggen med tid, handling, entitet og bruger](admin-log)
 
 ## Sikkerhedskopi {#profile-restore-backup}
 
