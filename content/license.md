@@ -36,7 +36,7 @@ booqr bygger på åbne komponenter, hvis licenser kræver, at vi nævner dem. He
 - [TanStack Query](https://github.com/TanStack/query) — MIT
 - [Event Calendar](https://github.com/vkurko/calendar) — MIT
 - [Tailwind CSS](https://github.com/tailwindlabs/tailwindcss) og [@tailwindcss/forms](https://github.com/tailwindlabs/tailwindcss-forms) — MIT
-- [Paraglide JS](https://github.com/opral/paraglide-js) — Apache License 2.0
+- [Paraglide JS](https://github.com/opral/paraglide-js) — MIT
 - [Nunito Variable via Fontsource](https://github.com/fontsource/font-files) — SIL Open Font License 1.1
 
 ### Tjenesten bag (API)
