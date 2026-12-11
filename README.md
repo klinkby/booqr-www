@@ -28,11 +28,9 @@ Plain CSS only — no SCSS/Dart Sass.
 
 ## Notes
 
-- **Zero third-party requests.** System fonts, no CDN, no analytics.
+- **Zero third-party requests.** No CDN, no analytics.
   CSP is `default-src 'self'`; the stylesheet is inlined and its SHA-256 goes
   into `style-src`.
-- `params.noindex = true` in `hugo.toml` keeps the site out of search
-  results (robots meta + `Disallow`).
 
 ## Deploy
 
