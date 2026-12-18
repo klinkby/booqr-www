@@ -13,7 +13,7 @@ Her lærer du at styre planen og dine kunder. Alt i [vejledningen for kunder](/g
 Under **Plan** ser du ugens ledige tider. Den valgte medarbejders aftaler vises i blåt.
 
 - Vælg **Vælg medarbejder at vise** for at se en anden medarbejders uge.
-- Brug **Forrige uge** og **Næste uge** til at bladre, og **I dag** for at springe til i dag.
+- Brug **Forrige uge** og **Næste uge** til at bladre en uge, **4 uger tilbage** og **4 uger frem** til at springe fire uger, og **I dag** for at springe til i dag. På en telefon viser planen én dag ad gangen, og knapperne bladrer en dag eller en uge.
 - Vælg **Udvid timer (+6t)** for at gøre dagen seks timer længere.
 
 ![Ugeplanen med ledige tider og en medarbejders aftaler i blåt](admin-plan-appointments-overlay)
@@ -37,13 +37,13 @@ Du kan bestille en tid på en kundes vegne. Vælg **Book** ud for kunden under *
 
 ## Flyt eller aflys en kundes tid
 
-1. {{< anchor "admin-plan-appointment-details" >}}Klik på aftalen i planen. Du ser kundens kontaktoplysninger og en eventuel note.
-2. Vælg **Ombook** for at flytte den, **Annuller booking** for at aflyse den, eller **Dupliker booking** for at bestille samme ydelse til kunden igen.
-3. Vælg **Luk**, når du er færdig.
+1. {{< anchor "admin-plan-appointment-details" >}}Klik på aftalen i planen. Den bliver markeret med en ramme, og under **Aftaledetaljer** ser du dato og tidspunkt, ydelse og varighed, kunden og kundens eventuelle **Besked**, og nederst lokation og medarbejder. Klik på kundens navn for at åbne kunden under **Kontakter**, eller på telefonikonet ved siden af for at ringe op. På en telefon åbner detaljerne nederst på skærmen.
+2. Vælg **Booking-handlinger** (⋮) ved siden af tidspunktet. Vælg **Ombook** for at flytte aftalen, **Annuller booking** for at aflyse den, eller **Dupliker booking** for at bestille samme ydelse til kunden igen.
+3. Vælg **Luk**, når du er færdig. På en telefon lukker du med krydset øverst.
 
 Som medarbejder er du ikke bundet af 24-timersgrænsen, som gælder kunder.
 
-![En aftale i planen med menuen åben: Dupliker booking, Ombook og Annuller booking](admin-plan-appointment-menu-open)
+![Aftaledetaljer for en markeret aftale med menuen åben ved tidspunktet: Dupliker booking, Ombook og Annuller booking](admin-plan-appointment-menu-open)
 
 ## Find og ret en kunde {#admin-contacts}
 
