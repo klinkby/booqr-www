@@ -6,6 +6,10 @@ draft: false
 
 booqr er online booking til akupunktører, zoneterapeuter, massører og andre behandlere. Klienterne finder selv en ledig tid døgnet rundt, og klinikken får et roligt overblik over kalenderen.
 
+## Vores historie
+
+booqr åbnede i 2026 og er tredje generation af vores bookingsystem. Bag det ligger mere end ti års erfaring med stabil drift af bookingsystemer.
+
 ## Hvem står bag?
 
 booqr er skabt og drives af Mads Klinkby fra København. booqr er i lukket beta for et lille antal klinikker.
