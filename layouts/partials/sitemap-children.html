@@ -1,0 +1,13 @@
+{{- /* Nested list for the sitemap page (recursive): a section's own pages, unless it sets
+       `sitemap_leaf: true`, plus pages that name this one in `sitemap_parent`. */ -}}
+{{- $kids := slice }}
+{{- if not .Params.sitemap_leaf }}{{ range .Pages }}{{ $kids = $kids | append . }}{{ end }}{{ end }}
+{{- $path := .Path }}
+{{- range site.Pages }}{{ if eq .Params.sitemap_parent $path }}{{ $kids = $kids | append . }}{{ end }}{{ end }}
+{{- with $kids }}
+<ul>
+  {{- range . }}
+  <li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ partial "sitemap-children.html" . }}</li>
+  {{- end }}
+</ul>
+{{- end -}}

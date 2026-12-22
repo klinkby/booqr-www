@@ -2,12 +2,12 @@
 title: "Priser"
 description: "Introduktionspris: 99 kr. ekskl. moms pr. bruger pr. måned (normalpris 169 kr.). Ingen binding og ingen skjulte gebyrer."
 layout: "price"
-badge: "💛 Priser"
+# Sitemap page: listed under "Kom i gang" (the only page that links here).
+sitemap_parent: "/get-started"
 hero_title: "Én pris."
 hero_highlight: "Ingen overraskelser."
 hero_lead: "Du betaler kun for de brugere, der arbejder i booqr — og lige nu til introduktionspris."
 plan_title: "Abonnement"
-offer: "Introduktionstilbud"
 price: "99,00 kr."
 price_unit: "pr. bruger pr. måned, ekskl. moms (normalpris 169,00 kr.)"
 includes:

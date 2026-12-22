@@ -1,21 +1,13 @@
 {{- define "main" }}
 {{- $p := .Params }}
-{{- $mailto := partial "mailto.html" . }}
 <section class="hero home" aria-labelledby="hero-title">
   <div class="shell">
-    {{- with $p.badge }}
-    <p class="badge" aria-hidden="true">{{ . }}</p>
-    {{- end }}
     <h1 id="hero-title">{{ $p.hero_title | default .Title }}{{ with $p.hero_highlight }} <span class="highlight">{{ . }}</span>{{ end }}</h1>
     {{- with $p.hero_lead }}
     <p class="lead">{{ . }}</p>
     {{- end }}
 
-    <section class="plan" aria-labelledby="plan-title">
-      <h2 id="plan-title">{{ $p.plan_title }}</h2>
-      {{- with $p.offer }}
-      <p class="badge">{{ . }}</p>
-      {{- end }}
+    <section class="plan" aria-label="{{ $p.plan_title }}">
       <p class="amount">{{ $p.price }}</p>
       <p class="per">{{ $p.price_unit }}</p>
       {{- with $p.includes }}
@@ -25,7 +17,7 @@
         {{- end }}
       </ul>
       {{- end }}
-      <p class="actions"><a class="button" href="{{ $mailto }}">Anmod om en invitation</a></p>
+      <p class="actions"><a class="button" href="{{ "get-started/" | relLangURL }}">Kom i gang</a></p>
     </section>
     {{- with $p.example }}
     <p class="note">{{ . }}</p>

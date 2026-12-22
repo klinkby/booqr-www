@@ -8,16 +8,6 @@
 <main id="main-content">
 {{- block "main" . }}{{ end }}
 </main>
-{{- with .Site.Menus.footer }}
-<footer class="site-footer">
-  <nav aria-label="Juridiske sider">
-    <ul>
-      {{- range . }}
-      <li><a href="{{ .URL }}"{{ if $.IsMenuCurrent "footer" . }} aria-current="page"{{ end }}{{ if hasPrefix .URL "https://" }} target="_blank" rel="noopener noreferrer" aria-label="{{ .Name }} (åbner i nyt vindue)"{{ end }}>{{ .Name }}</a></li>
-      {{- end }}
-    </ul>
-  </nav>
-</footer>
-{{- end }}
+{{ partial "footer.html" . }}
 </body>
 </html>

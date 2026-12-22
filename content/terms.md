@@ -3,7 +3,6 @@ title: "Vilkår for brug af booqr"
 description: "Vilkår for udbydere og kunder på booqr: oprettelse, booking, afbestilling og rimelig brug."
 date: 2026-11-14
 layout: "legal"
-badge: "📜 Vilkår"
 draft: false
 ---
 
@@ -70,7 +69,7 @@ Prisen afhænger af antallet af brugere med rollen administrator eller medarbejd
 
 Den første abonnementsperiode løber fra oprettelsen til udgangen af kalendermåneden og betales forholdsmæssigt for de resterende dage. Den faktureres ved oprettelsen.
 
-En introduktionspris på [prislisten](/price/) gælder, indtil vi varsler en prisændring efter reglerne ovenfor.
+En introduktionspris på prislisten gælder, indtil vi varsler en prisændring efter reglerne ovenfor.
 
 Forudbetalte beløb refunderes ikke. Opsiger vi aftalen, uden at du har misligholdt den, refunderer vi dog den forudbetalte del af perioden efter ophøret.
 

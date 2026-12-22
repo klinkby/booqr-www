@@ -3,7 +3,6 @@ title: "Databehandleraftale"
 description: "Databehandleraftalen mellem booqr og udbydere efter databeskyttelsesforordningens artikel 28."
 date: 2026-11-14
 layout: "legal"
-badge: "🗂️ Databehandling"
 draft: false
 ---
 

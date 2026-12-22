@@ -1,53 +1,102 @@
 {{- define "main" }}
 {{- $p := .Params }}
-{{- $mailto := partial "mailto.html" . }}
-<section class="hero home" aria-labelledby="hero-title">
-  <div class="shell">
-    {{- with $p.badge }}
-    <p class="badge">{{ . }}</p>
-    {{- end }}
-    <h1 id="hero-title">{{ $p.hero_title | default .Title }}{{ with $p.hero_highlight }} <span class="highlight">{{ . }}</span>{{ end }}</h1>
-    {{- with $p.hero_lead }}
-    <p class="lead">{{ . }}</p>
-    {{- end }}
-    <p class="actions">
-      <a class="button" href="{{ $mailto }}">Anmod om en invitation</a>
-    </p>
-    <p class="note"><a href="{{ "price/" | relLangURL }}">{{ $p.price_note | default "Se priser" }}</a></p>
-    {{- with $p.audiences }}
-    <ul class="chips" aria-label="Til behandlere inden for">
-      {{- range . }}
-      <li>{{ . }}</li>
+{{- $start := "get-started/" | relLangURL }}
+{{- $shots := (site.GetPage "/guide").Resources }}
+<section class="hero split" aria-labelledby="hero-title">
+  <div class="shell wide">
+    <div class="hero-copy">
+      {{- with $p.price_note }}
+      <p class="eyebrow price-note">{{ . }}</p>
       {{- end }}
-    </ul>
+      <h1 id="hero-title">{{ $p.hero_title | default .Title }}{{ with $p.hero_highlight }} <span class="highlight">{{ . }}</span>{{ end }}</h1>
+      {{- with $p.hero_lead }}
+      <p class="lead">{{ . }}</p>
+      {{- end }}
+      <p class="actions">
+        <a class="button" href="{{ $start }}">Kom i gang</a>
+      </p>
+    </div>
+    {{- with $p.hero_image }}
+    <img class="hero-image" src="{{ . | relURL }}" alt="{{ $p.hero_image_alt }}" width="1200" height="843" fetchpriority="high">
     {{- end }}
   </div>
 </section>
 
-{{- with $p.features }}
-<section class="band" aria-labelledby="features-title">
+<nav class="page-nav" aria-label="På denne side">
+  <div class="bar">
+    <ul>
+      {{- range $p.groups }}
+      <li><a href="#{{ .id }}">{{ .nav }}</a></li>
+      {{- end }}
+      <li><a href="#tryghed">{{ $p.trust_nav }}</a></li>
+      <li><a href="#priser">{{ $p.price_nav }}</a></li>
+    </ul>
+    <a class="button small" href="{{ $start }}">Kom i gang</a>
+  </div>
+</nav>
+
+{{- range $i, $g := $p.groups }}
+<section id="{{ $g.id }}" class="feature{{ if modBool $i 2 }}{{ else }} flip{{ end }}" aria-labelledby="{{ $g.id }}-title">
   <div class="shell wide">
-    <h2 id="features-title">Alt det, din klinik har brug for</h2>
-    {{ partial "cards.html" . }}
+    <div class="feature-copy">
+      {{- with $g.eyebrow }}
+      <p class="eyebrow">{{ . }}</p>
+      {{- end }}
+      <h2 id="{{ $g.id }}-title">{{ $g.title }}</h2>
+      <p class="lead">{{ $g.text }}</p>
+      <ul class="points">
+        {{- range $g.points }}
+        <li>
+          <span class="icon">{{ partial "icon.html" .icon }}</span>
+          <div>
+            <h3>{{ .title }}</h3>
+            <p>{{ .text | markdownify }}</p>
+          </div>
+        </li>
+        {{- end }}
+      </ul>
+    </div>
+    {{- with $g.screenshot }}
+    {{- with $shots.Get (printf "screenshots/%s.webp" .) }}
+    <figure class="window">
+      <img src="{{ .RelPermalink }}" alt="{{ $g.image_alt }}" width="{{ .Width }}" height="{{ .Height }}" loading="lazy">
+    </figure>
+    {{- else }}
+    {{- errorf "index.html: screenshot %q not found in content/guide/screenshots" . }}
+    {{- end }}
+    {{- else }}
+    <figure class="photo">
+      <img src="{{ $g.image | relURL }}" alt="{{ $g.image_alt }}" width="{{ $g.image_width }}" height="{{ $g.image_height }}" loading="lazy">
+    </figure>
+    {{- end }}
   </div>
 </section>
 {{- end }}
 
 {{- with $p.trust }}
-<section class="band trust" aria-labelledby="trust-title">
+{{- /* Background photo is set in main.css — a style attribute would break the hash-pinned CSP style-src. */}}
+<section id="tryghed" class="band trust" aria-labelledby="trust-title">
   <div class="shell wide">
-    <h2 id="trust-title">Hurtig, moderne og sikker</h2>
+    <h2 id="trust-title">{{ $p.trust_title }}</h2>
     {{ partial "cards.html" . }}
   </div>
 </section>
 {{- end }}
+
+<section id="priser" class="feature pricing" aria-labelledby="price-title">
+  <div class="shell">
+    <p class="eyebrow">{{ $p.price_nav }}</p>
+    <h2 id="price-title">{{ $p.price_title }}</h2>
+    <p class="lead">{{ $p.price_lead }}</p>
+  </div>
+</section>
 
 <section class="band cta" aria-labelledby="cta-title">
   <div class="shell">
     <h2 id="cta-title">{{ $p.cta_title }}</h2>
     <p class="lead">{{ $p.cta_lead }}</p>
     <p class="actions">
-      <a class="button" href="{{ $mailto }}">Skriv til {{ $p.invite_email }}</a>
+      <a class="button" href="{{ $start }}">Kom i gang med booqr</a>
     </p>
   </div>
 </section>

@@ -41,10 +41,13 @@ Hugo **extended** 0.165+. Own templates under `layouts/` — no external theme.
 
 | Path | What |
 | --- | --- |
-| `content/_index.md` | Front page copy + front matter |
+| `content/_index.md` | Front page copy + front matter: hero, `groups` (alternating image/text feature rows; `nav` labels feed the sticky in-page nav), trust band, price teaser, CTA |
+| `content/get-started.md`, `about.md`, `contact.md`, `sitemap.md` | Kom i gang (invite mailto lives here), Om, Kontakt, human sitemap (built from the footer menus) |
+| `static/images/` | Pexels-licensed photos as WebP (credited in `content/license.md`); `booking-phone.webp` is Pexels 6611918 with the `book-service-times` screenshot perspective-fitted onto the screen by `tools/phone-composite.py` (Python 3 + numpy + Pillow; usage in its docstring) — rerun it when that screenshot changes. The trust-band background is referenced from `main.css` (a `style` attribute would break the CSP hash) |
+| `hugo.toml` `[params.company]`, `footer_columns`, `menus.footer_*` | Address/CVR for footer + contact page; footer columns, also used by the sitemap page |
 | `content/problems/` | RFC 7807 error-type explanations (Danish) |
 | `content/guide/` | App user guide in three role pages — `_index.md` (customer, `/guide/`), `employee/` and `admin/` (none in any menu), each linking down to the lower role. Plain Markdown task-based body rendered by `layouts/_default/guide.html` (`.TableOfContents`). The app deep-links to ids: put them on headings (`## Titel {#id}`) or on steps via `{{< anchor "id" >}}`; list them all in front matter `anchors:` — the build fails if one is missing or duplicated. Screenshots: `![alt](name)` on its own line, resolved from `screenshots/name.webp` (copies of booqr-app `e2e/screenshots/guide/*.webp`; missing file fails the build) |
-| `layouts/` | Own templates (`404.html` is the GitHub Pages 404); `partials/header.html` is the sticky site header + skip link, `partials/mailto.html` builds the invite mailto; `hero_highlight` front matter renders the gradient phrase of the h1 |
+| `layouts/` | Own templates (`404.html` is the GitHub Pages 404); `partials/header.html` is the site header (logo only, not sticky) + skip link; the front page's in-page nav is the sticky bar, `partials/mailto.html` builds the invite mailto; `hero_highlight` front matter renders the gradient phrase of the h1 |
 | `layouts/partials/icon.html` + `assets/icons/` | Inline Heroicons (outline, MIT, `LICENSE` alongside); front-matter `icon:` is the file name without `.svg` |
 | `static/fonts/` | Self-hosted Nunito Variable (latin) + `OFL.txt` |
 | `assets/css/main.css` | Design system, one file |

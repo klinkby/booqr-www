@@ -1,0 +1,37 @@
+{{- define "main" }}
+{{- $p := .Params }}
+{{- $hp := site.Home.Params }}
+<section class="hero" aria-labelledby="hero-title">
+  <div class="shell">
+    <h1 id="hero-title">{{ $p.hero_title | default .Title }}{{ with $p.hero_highlight }} <span class="highlight">{{ . }}</span>{{ end }}</h1>
+    {{- with $p.hero_lead }}
+    <p class="lead">{{ . }}</p>
+    {{- end }}
+  </div>
+</section>
+
+<section class="band" aria-labelledby="steps-title">
+  <div class="shell">
+    <h2 id="steps-title">Sådan gør du</h2>
+    <ol class="steps">
+      {{- range $p.steps }}
+      <li>
+        <h3>{{ .title }}</h3>
+        <p>{{ .text | markdownify }}</p>
+      </li>
+      {{- end }}
+    </ol>
+  </div>
+</section>
+
+<section class="band cta" aria-labelledby="cta-title">
+  <div class="shell">
+    <h2 id="cta-title">Klar til at prøve booqr?</h2>
+    <p class="lead">Skriv til <strong>{{ $hp.invite_email }}</strong>, så sender vi dig en invitation. {{ $hp.price_note }} pr. bruger pr. måned.</p>
+    <p class="actions">
+      <a class="button" href="{{ partial "mailto.html" . }}">Anmod om en invitation</a>
+    </p>
+    <p class="note"><a href="{{ "price/" | relLangURL }}">Se priser</a> · <a href="{{ "contact/" | relLangURL }}">Har du spørgsmål?</a></p>
+  </div>
+</section>
+{{- end }}

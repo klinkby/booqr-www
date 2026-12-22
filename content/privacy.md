@@ -3,7 +3,6 @@ title: "Privatlivspolitik"
 description: "Hvilke personoplysninger booqr behandler, hvem der er ansvarlig, og hvilke rettigheder du har."
 date: 2026-11-14
 layout: "legal"
-badge: "🔒 Privatliv"
 draft: false
 ---
 

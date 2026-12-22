@@ -30,6 +30,7 @@ booqr bygger på åbne komponenter, hvis licenser kræver, at vi nævner dem. He
 
 - [Nunito Variable](https://github.com/googlefonts/nunito) — SIL Open Font License 1.1 ([licenstekst](https://openfontlicense.org/open-font-license-official-text/))
 - [Heroicons](https://github.com/tailwindlabs/heroicons) — MIT, © Tailwind Labs, Inc.
+- Fotos fra Pexels — [Pexels-licensen](https://www.pexels.com/license/): [behandling](https://www.pexels.com/photo/6076147/), [behandlingsrum](https://www.pexels.com/photo/35884502/) og [mobil i hånden](https://www.pexels.com/photo/6611918/) (med et skærmbillede fra booqr indsat)
 
 ### Bookingappen
 

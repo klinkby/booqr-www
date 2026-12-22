@@ -1,0 +1,30 @@
+{{- $c := site.Params.company }}
+<footer class="site-footer">
+  <div class="footer-grid">
+    <section class="footer-brand" aria-labelledby="footer-brand-title">
+      <h2 id="footer-brand-title" class="brand"><img src="{{ "favicon.svg" | relURL }}" alt="" width="24" height="24"><span>booqr</span></h2>
+      <p>Online booking til behandlere.</p>
+      <address>
+        {{ $c.name }}<br>
+        {{ $c.street }}<br>
+        {{ $c.postcode }} {{ $c.city }}<br>
+        <a href="mailto:{{ $c.email }}">{{ $c.email }}</a>
+      </address>
+    </section>
+    {{- range site.Params.footer_columns }}
+    {{- $menu := .menu }}
+    <nav aria-labelledby="{{ $menu }}-title">
+      <h2 id="{{ $menu }}-title">{{ .title }}</h2>
+      <ul>
+        {{- range index site.Menus $menu }}
+        <li>{{ partial "menu-link.html" (dict "page" $ "menu" $menu "entry" .) }}</li>
+        {{- end }}
+      </ul>
+    </nav>
+    {{- end }}
+  </div>
+  <div class="footer-bottom">
+    <p>© {{ now.Year }} {{ $c.name }} · CVR-nr. {{ $c.cvr }}</p>
+    <p><a href="{{ "sitemap/" | relLangURL }}"{{ if eq .RelPermalink ("sitemap/" | relLangURL) }} aria-current="page"{{ end }}>Sitemap</a></p>
+  </div>
+</footer>

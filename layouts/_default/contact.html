@@ -1,0 +1,52 @@
+{{- define "main" }}
+{{- $p := .Params }}
+{{- $c := site.Params.company }}
+<section class="hero split contact" aria-labelledby="hero-title">
+  <div class="shell wide">
+    <div class="hero-copy">
+      {{- with $p.eyebrow }}
+      <p class="eyebrow">{{ . }}</p>
+      {{- end }}
+      <h1 id="hero-title">{{ $p.hero_title | default .Title }}{{ with $p.hero_highlight }} <span class="highlight">{{ . }}</span>{{ end }}</h1>
+      {{- with $p.lead }}
+      <p class="lead">{{ . }}</p>
+      {{- end }}
+      <p class="actions">
+        <a class="button" href="mailto:{{ $c.email }}">Skriv til {{ $c.email }}</a>
+      </p>
+    </div>
+    <section class="contact-card" aria-labelledby="company-title">
+      <h2 id="company-title">booqr v/ {{ $c.name }}</h2>
+      <dl>
+        <div>
+          <dt><span class="icon">{{ partial "icon.html" "envelope" }}</span>E-mail</dt>
+          <dd><a href="mailto:{{ $c.email }}">{{ $c.email }}</a></dd>
+        </div>
+        <div>
+          <dt><span class="icon">{{ partial "icon.html" "map-pin" }}</span>Adresse</dt>
+          <dd><address>{{ $c.street }}<br>{{ $c.postcode }} {{ $c.city }}</address></dd>
+        </div>
+        <div>
+          <dt><span class="icon">{{ partial "icon.html" "identification" }}</span>CVR-nr.</dt>
+          <dd>{{ $c.cvr }}</dd>
+        </div>
+        {{- with $p.status_url }}
+        <div>
+          <dt><span class="icon">{{ partial "icon.html" "signal" }}</span>Driftstatus</dt>
+          <dd><a href="{{ . }}" target="_blank" rel="noopener noreferrer" aria-label="Se driftstatus (åbner i nyt vindue)">Se driftstatus</a></dd>
+        </div>
+        {{- end }}
+      </dl>
+    </section>
+  </div>
+</section>
+
+{{- with $p.help }}
+<section class="band" aria-labelledby="help-title">
+  <div class="shell wide">
+    <h2 id="help-title">{{ $p.help_title }}</h2>
+    {{ partial "cards.html" . }}
+  </div>
+</section>
+{{- end }}
+{{- end }}

@@ -1,0 +1,8 @@
+{{- /* Markdown links. External (https://) links open in a new tab and say so in the
+       accessible name, as the house rules require. */ -}}
+{{- $external := hasPrefix .Destination "https://" -}}
+<a href="{{ .Destination | safeURL }}"
+  {{- with .Title }} title="{{ . }}"{{ end }}
+  {{- if $external }} target="_blank" rel="noopener noreferrer" aria-label="{{ .PlainText }} (åbner i nyt vindue)"{{ end -}}
+>{{ .Text }}</a>
+{{- /* chomp trailing newline */ -}}

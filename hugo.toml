@@ -28,19 +28,63 @@ enableRobotsTXT = true
   # Disallow), e.g. while a rebuild is under way.
   noindex = false
 
-[[menus.footer]]
+  # Company details for the footer and the contact page (same as the legal pages).
+  [params.company]
+    name = "Mads Klinkby"
+    cvr = "30632885"
+    street = "Islands Brygge 106"
+    postcode = "2300"
+    city = "København S"
+    email = "m@booqr.dk"
+
+  # Footer columns (menus below), also listed on the sitemap page.
+  [[params.footer_columns]]
+    menu = "footer_product"
+    title = "booqr"
+  [[params.footer_columns]]
+    menu = "footer_company"
+    title = "Virksomheden"
+  [[params.footer_columns]]
+    menu = "footer_legal"
+    title = "Juridisk"
+
+# Footer columns, in this order; also listed on the sitemap page.
+# https:// URLs open in a new tab automatically.
+[[menus.footer_product]]
+  name = "Kom i gang"
+  pageRef = "/get-started"
+  weight = 10
+[[menus.footer_product]]
+  name = "Brugervejledning"
+  pageRef = "/guide"
+  weight = 30
+[[menus.footer_product]]
+  name = "Driftstatus"
+  url = "https://stats.uptimerobot.com/icVHn7BsVj"
+  weight = 40
+
+[[menus.footer_company]]
+  name = "Om booqr"
+  pageRef = "/about"
+  weight = 10
+[[menus.footer_company]]
+  name = "Kontakt"
+  pageRef = "/contact"
+  weight = 20
+
+[[menus.footer_legal]]
   name = "Vilkår"
   pageRef = "/terms"
   weight = 10
-[[menus.footer]]
+[[menus.footer_legal]]
   name = "Privatlivspolitik"
   pageRef = "/privacy"
   weight = 20
-[[menus.footer]]
+[[menus.footer_legal]]
   name = "Databehandleraftale"
   pageRef = "/data-processing"
   weight = 30
-[[menus.footer]]
-  name = "Driftstatus"
-  url = "https://stats.uptimerobot.com/icVHn7BsVj"
+[[menus.footer_legal]]
+  name = "Licens og ophavsret"
+  pageRef = "/license"
   weight = 40

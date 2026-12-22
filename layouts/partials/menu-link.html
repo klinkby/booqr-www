@@ -1,0 +1,5 @@
+{{- /* One menu entry as a link. Context: dict "page" (current page), "menu" (menu name), "entry".
+       https:// URLs open in a new tab and say so in the accessible name. */ -}}
+{{- with .entry -}}
+<a href="{{ .URL }}"{{ if $.page.IsMenuCurrent $.menu . }} aria-current="page"{{ end }}{{ if hasPrefix .URL "https://" }} target="_blank" rel="noopener noreferrer" aria-label="{{ .Name }} (åbner i nyt vindue)"{{ end }}>{{ .Name }}</a>
+{{- end -}}

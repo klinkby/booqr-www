@@ -2,6 +2,9 @@
 title: "Fejltyper"
 description: "Oversigt over de fejl booqr's API kan returnere, og hvordan du kommer videre."
 draft: false
+# Sitemap page: listed under the user guide, without the individual error pages.
+sitemap_parent: "/guide"
+sitemap_leaf: true
 # Disallowed in robots.txt, so keep the section out of sitemap.xml too.
 cascade:
   sitemap:

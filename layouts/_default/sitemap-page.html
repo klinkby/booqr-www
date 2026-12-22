@@ -1,0 +1,49 @@
+{{- define "main" }}
+{{- /* Every page appears: first the footer columns (with sub-pages of sections nested),
+       then any top-level page no footer menu links to. New pages show up automatically.
+       Front matter `sitemap_parent: "/path"` nests a page elsewhere; see sitemap-children.html. */}}
+{{- $listed := slice $.RelPermalink site.Home.RelPermalink }}
+{{- range site.Params.footer_columns }}
+  {{- range index site.Menus .menu }}
+    {{- with .Page }}{{ $listed = $listed | append .RelPermalink }}{{ end }}
+  {{- end }}
+{{- end }}
+{{- $rest := slice }}
+{{- range site.Home.Pages }}
+  {{- if not (or (in $listed .RelPermalink) .Params.sitemap_parent) }}{{ $rest = $rest | append . }}{{ end }}
+{{- end }}
+<article class="doc">
+  <div class="shell">
+    <header class="doc-head">
+      <h1>{{ .Title }}</h1>
+      <p class="lead">Alle sider på booqr.dk. Søgemaskiner kan bruge <a href="{{ "sitemap.xml" | relURL }}">sitemap.xml</a>.</p>
+    </header>
+    <div class="prose sitemap">
+      <ul>
+        <li><a href="{{ "/" | relLangURL }}">Forside</a></li>
+      </ul>
+      {{- range site.Params.footer_columns }}
+      {{- $menu := .menu }}
+      <section aria-labelledby="sitemap-{{ $menu }}">
+        <h2 id="sitemap-{{ $menu }}">{{ .title }}</h2>
+        <ul>
+          {{- range index site.Menus $menu }}
+          <li>{{ partial "menu-link.html" (dict "page" $ "menu" $menu "entry" .) }}{{ with .Page }}{{ partial "sitemap-children.html" . }}{{ end }}</li>
+          {{- end }}
+        </ul>
+      </section>
+      {{- end }}
+      {{- with $rest }}
+      <section aria-labelledby="sitemap-more">
+        <h2 id="sitemap-more">Flere sider</h2>
+        <ul>
+          {{- range . }}
+          <li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ partial "sitemap-children.html" . }}</li>
+          {{- end }}
+        </ul>
+      </section>
+      {{- end }}
+    </div>
+  </div>
+</article>
+{{- end }}
