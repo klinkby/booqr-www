@@ -27,9 +27,9 @@ Lige nu koster booqr 99 kr. ekskl. moms pr. bruger pr. måned i stedet for norma
 
 Den første måned betaler du kun for de resterende dage fra den dag, du opretter dig.
 
-### Betaling forud
+### Betaling
 
-Abonnementet betales forud. Fakturaen sendes den første hverdag i måneden, og betalingsfristen er netto 8 dage. Ved forsinket betaling gælder [vilkårene](/terms/#26-betaling).
+Abonnementet betales forud. Fakturaen sendes den første hverdag i måneden, og betalingsfristen er netto 8 dage.
 
 ### Ændringer og opsigelse
 
