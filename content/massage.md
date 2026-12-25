@@ -1,0 +1,45 @@
+---
+title: "Online booking til massører"
+description: "Fuld kalender uden telefonstyr. Lad klienterne booke og genbooke selv — færre udeblivelser, mindre administration. 99 kr. om måneden, ingen binding."
+layout: "landing"
+eyebrow: "Til massører"
+hero_title: "Fuld kalender —"
+hero_highlight: "uden telefonstyr"
+hero_lead: "Jo flere klienter, jo flere opkald. Med booqr booker klienterne selv — og du bruger tiden på massage, ikke på administration."
+groups:
+  - eyebrow: "Flere bookinger"
+    title: "Klienterne booker selv — også genbookinger"
+    text: "Gør det nemt for klienterne at booke deres næste tid, allerede når de går ud ad døren. Færre ledige huller i kalenderen."
+    image: "images/booking-phone.webp"
+    image_alt: "En person holder en mobil med booqrs bookingside, hvor ledige tider vises"
+    image_width: 900
+    image_height: 1080
+    points:
+      - icon: "calendar-days"
+        title: "Nem genbooking"
+        text: "Klienten kan booke næste tid direkte fra bekræftelsesmailen — uden at ringe."
+      - icon: "bolt"
+        title: "Hurtig booking"
+        text: "Få trin fra forside til bekræftet tid. Klienterne booker på mobilen på under et minut."
+      - icon: "envelope"
+        title: "Færre udeblivelser"
+        text: "Automatiske påmindelser reducerer antallet af klienter, der glemmer deres tid."
+  - eyebrow: "Det betaler sig"
+    title: "99 kr. om måneden — tjent ind på én behandling"
+    text: "For prisen af én enkelt behandling får du et helt bookingsystem. Ingen binding, ingen skjulte gebyrer."
+    screenshot: "admin-contacts"
+    image_alt: "booqrs klientkartotek med oversigt over klienter og deres oplysninger"
+    points:
+      - icon: "rocket-launch"
+        title: "Kom i gang på dagen"
+        text: "Vi opretter din klinik, og du kan lægge ydelser og tider ind med det samme."
+      - icon: "shield-check"
+        title: "Ingen binding"
+        text: "Opsig med kort varsel. Du betaler kun for de brugere, der arbejder i systemet."
+      - icon: "arrow-down-tray"
+        title: "Dine data er dine"
+        text: "Hent dine klientdata når som helst. Ingen lock-in."
+cta_title: "Klar til at fylde kalenderen?"
+cta_lead: "booqr er i lukket beta for et lille antal klinikker. Se, hvordan du kommer i gang."
+draft: false
+---

@@ -1,0 +1,45 @@
+---
+title: "Online booking til akupunktører"
+description: "Professionel bookingside til din akupunkturklinik. Én kalender for alle behandlere og lokationer. Dansk system med servere i Norden og GDPR."
+layout: "landing"
+eyebrow: "Til akupunktører"
+hero_title: "Professionel booking —"
+hero_highlight: "uden administrativt besvær"
+hero_lead: "Giv dine klienter en moderne bookingside, og få selv et samlet overblik over klinikkens kalender — uanset hvor mange behandlere I er."
+groups:
+  - eyebrow: "Til klinikken"
+    title: "Én kalender for hele klinikken"
+    text: "Er I flere behandlere eller flere lokationer? booqr holder styr på, hvem der behandler hvor — og klienterne vælger selv deres foretrukne behandler."
+    screenshot: "admin-plan-create-vacancy"
+    image_alt: "booqrs ugeplan med bookinger fordelt på ugens dage og et panel til at oprette en ny ledig tid"
+    points:
+      - icon: "users"
+        title: "Flere behandlere"
+        text: "Hver behandler har sin egen kalender, og klienterne vælger selv, hvem de vil bookes hos."
+      - icon: "map-pin"
+        title: "Flere adresser"
+        text: "Klinikken har måske flere lokationer — booqr holder styr på, hvor hver behandling finder sted."
+      - icon: "calendar-days"
+        title: "Samlet overblik"
+        text: "Se alle bookinger på tværs af behandlere og lokationer i én ugeplan."
+  - eyebrow: "Til dine klienter"
+    title: "En bookingside, der matcher din klinik"
+    text: "Klienterne møder en professionel bookingside på klinikkens eget navn — med bekræftelse og påmindelse på e-mail."
+    image: "images/booking-phone.webp"
+    image_alt: "En person holder en mobil med booqrs bookingside, hvor ledige tider vises"
+    image_width: 900
+    image_height: 1080
+    points:
+      - icon: "link"
+        title: "Egen bookingside"
+        text: "En adresse med klinikkens navn — klar til hjemmesiden og sociale medier."
+      - icon: "envelope"
+        title: "Automatiske e-mails"
+        text: "Bekræftelse og påmindelse sendes automatisk — klienten kan selv ombooke eller aflyse."
+      - icon: "language"
+        title: "Dansk og engelsk"
+        text: "Bookingsiden taler begge sprog, så også udenlandske klienter er godt hjulpet."
+cta_title: "Vil I have styr på klinikkens kalender?"
+cta_lead: "booqr er i lukket beta for et lille antal klinikker. Se, hvordan I kommer i gang."
+draft: false
+---

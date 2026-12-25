@@ -1,0 +1,82 @@
+{{- define "main" }}
+{{- $p := .Params }}
+{{- $start := "get-started/" | relLangURL }}
+{{- $hp := site.Home.Params }}
+{{- $shots := (site.GetPage "/guide").Resources }}
+<section class="hero" aria-labelledby="hero-title">
+  <div class="shell">
+    {{- with $p.eyebrow }}
+    <p class="eyebrow">{{ . }}</p>
+    {{- end }}
+    <h1 id="hero-title">{{ $p.hero_title | default .Title }}{{ with $p.hero_highlight }} <span class="highlight">{{ . }}</span>{{ end }}</h1>
+    {{- with $p.hero_lead }}
+    <p class="lead">{{ . }}</p>
+    {{- end }}
+    <p class="actions">
+      <a class="button" href="{{ $start }}">Kom i gang</a>
+    </p>
+    {{- with $hp.price_note }}
+    <p class="note">{{ . }} pr. bruger pr. måned</p>
+    {{- end }}
+  </div>
+</section>
+
+{{- range $i, $g := $p.groups }}
+<section class="feature{{ if modBool $i 2 }}{{ else }} flip{{ end }}" aria-labelledby="feature-{{ $i }}-title">
+  <div class="shell wide">
+    <div class="feature-copy">
+      {{- with $g.eyebrow }}
+      <p class="eyebrow">{{ . }}</p>
+      {{- end }}
+      <h2 id="feature-{{ $i }}-title">{{ $g.title }}</h2>
+      <p class="lead">{{ $g.text }}</p>
+      <ul class="points">
+        {{- range $g.points }}
+        <li>
+          <span class="icon">{{ partial "icon.html" .icon }}</span>
+          <div>
+            <h3>{{ .title }}</h3>
+            <p>{{ .text | markdownify }}</p>
+          </div>
+        </li>
+        {{- end }}
+      </ul>
+    </div>
+    {{- with $g.screenshot }}
+    {{- with $shots.Get (printf "screenshots/%s.webp" .) }}
+    <figure class="window">
+      <img src="{{ .RelPermalink }}" alt="{{ $g.image_alt }}" width="{{ .Width }}" height="{{ .Height }}" loading="lazy">
+    </figure>
+    {{- else }}
+    {{- errorf "landing.html: screenshot %q not found in content/guide/screenshots" . }}
+    {{- end }}
+    {{- else }}
+    {{- with $g.image }}
+    <figure class="photo">
+      <img src="{{ . | relURL }}" alt="{{ $g.image_alt }}" width="{{ $g.image_width }}" height="{{ $g.image_height }}" loading="lazy">
+    </figure>
+    {{- end }}
+    {{- end }}
+  </div>
+</section>
+{{- end }}
+
+{{- with $hp.trust }}
+<section class="band trust" aria-labelledby="trust-title">
+  <div class="shell wide">
+    <h2 id="trust-title">{{ $hp.trust_title }}</h2>
+    {{ partial "cards.html" . }}
+  </div>
+</section>
+{{- end }}
+
+<section class="band cta" aria-labelledby="cta-title">
+  <div class="shell">
+    <h2 id="cta-title">{{ $p.cta_title }}</h2>
+    <p class="lead">{{ $p.cta_lead }}</p>
+    <p class="actions">
+      <a class="button" href="{{ $start }}">Kom i gang med booqr</a>
+    </p>
+  </div>
+</section>
+{{- end }}
