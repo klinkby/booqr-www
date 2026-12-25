@@ -9,7 +9,8 @@ booqr er online booking til akupunktører, zoneterapeuter, massører og andre be
 ## Hvem står bag?
 
 booqr åbnede for de første klinikker i 2026 og er skabt af Mads Klinkby, CVR-nr. 30632885.
-Det er vores tredje generation af bookingsystemer, som vi har mere end 15 års erfaring med at drive, hvilket kan aflæses i vores [tilgængelighedsrapport](https://stats.uptimerobot.com/icVHn7BsVj).
+
+Det er vores tredje generation af bookingsystemer, som vi har mere end 15 års erfaring med at drive. Det kan ses i vores [overvågning af tilgængelighed](https://stats.uptimerobot.com/icVHn7BsVj).
 
 Indtil videre er booqr i lukket beta, hvilket betyder, at vi kun tager et lille antal klinikker ind.
 
