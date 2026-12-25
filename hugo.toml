@@ -30,7 +30,7 @@ enableRobotsTXT = true
 
   # Company details for the footer and the contact page (same as the legal pages).
   [params.company]
-    name = "Mads Klinkby"
+    name = "c/o Mads Klinkby"
     cvr = "30632885"
     street = "Islands Brygge 106"
     postcode = "2300"
