@@ -1,10 +1,10 @@
 ---
 title: "Online booking til massører"
-description: "Fuld kalender uden telefonstyr. Lad klienterne booke og genbooke selv — færre udeblivelser, mindre administration. 99 kr. om måneden, ingen binding."
+description: "Fuld kalender uden afbrydelser. Lad klienterne booke og genbooke selv — færre udeblivelser, mindre administration. 99 kr. om måneden, ingen binding."
 layout: "landing"
 eyebrow: "Til massører"
 hero_title: "Fuld kalender —"
-hero_highlight: "uden telefonstyr"
+hero_highlight: "uden afbrydelser"
 hero_lead: "Jo flere klienter, jo flere opkald. Med booqr booker klienterne selv — og du bruger tiden på massage, ikke på administration."
 groups:
   - eyebrow: "Flere bookinger"
