@@ -8,7 +8,7 @@ anchors: [admin-contacts-edit-change-role, admin-services, admin-services-new, a
 
 Denne vejledning er kun til administratorer. Alt i [vejledningen for medarbejdere](/guide/employee/) og [vejledningen for kunder](/guide/) gælder også for dig.
 
-Tandhjulet til højre for **Min profil** i topmenuen åbner en menu med **Ydelser**, **Lokationer**, **Log** og **Avanceret**. På en telefon står de fire under overskriften **Indstillinger** i menuen.
+Tandhjulet til højre for **Min profil** i topmenuen åbner en menu med **Ydelser**, **Lokationer**, **Log** og **Avanceret**. På en telefon står de fire direkte i menuen.
 
 ## Giv en medarbejder adgang {#admin-contacts-edit-change-role}
 
