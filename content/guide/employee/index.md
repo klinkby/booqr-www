@@ -8,6 +8,8 @@ anchors: [admin-plan, admin-plan-create-vacancy, admin-plan-view-vacancy, admin-
 
 Her lærer du at styre planen og dine kunder. Alt i [vejledningen for kunder](/guide/) gælder også for dig. Er du administrator? Se [vejledning for administratorer](/guide/admin/) om ydelser, lokationer, roller og administration.
 
+Tallet ved **Plan** viser, hvor mange bookinger der er oprettet i dag, og tallet ved **Kontakter**, hvor mange kontakter der er oprettet i dag. Aflyste bookinger og bookinger, der blot er flyttet fra en tidligere dag, tæller ikke med. På en telefon viser en prik på menuknappen, at der er nyt i dag.
+
 ## Din uge i planen {#admin-plan}
 
 Under **Plan** ser du ugens ledige tider. Den valgte medarbejders aftaler vises i blåt.
