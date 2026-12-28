@@ -3,12 +3,12 @@ title: Vejledning for administratorer
 description: 'Vejledning til booqr-appen for administratorer: roller, ydelser, lokationer, log og sikkerhedskopi.'
 layout: guide
 draft: false
-anchors: [admin-contacts-edit-change-role, admin-services, admin-services-new, admin-services-edit, admin-locations, admin-locations-new, admin-locations-edit, admin-log, admin-advanced]
+anchors: [admin-contacts-edit-change-role, admin-services, admin-services-new, admin-services-edit, admin-locations, admin-locations-new, admin-locations-edit, admin-advanced, admin-log]
 ---
 
 Denne vejledning er kun til administratorer. Alt i [vejledningen for medarbejdere](/guide/employee/) og [vejledningen for kunder](/guide/) gælder også for dig.
 
-Tandhjulet til højre for **Min profil** i topmenuen åbner en menu med **Ydelser**, **Lokationer**, **Log** og **Avanceret**. På en telefon står de fire direkte i menuen.
+Tandhjulet til højre for **Min profil** i topmenuen åbner en menu med **Ydelser**, **Lokationer** og **Avanceret**. På en telefon står de tre direkte i menuen.
 
 ## Giv en medarbejder adgang {#admin-contacts-edit-change-role}
 
@@ -45,15 +45,13 @@ Vil du ikke gemme dine ændringer, vælger du **Annuller**.
 
 ![Formularen til at rette en lokations oplysninger](admin-locations-edit)
 
-## Se hvem der har ændret hvad {#admin-log}
+## Avanceret {#admin-advanced}
 
-Vælg tandhjulet, og vælg **Log**. Her ser du, hvem der har oprettet, ændret eller slettet hvad, også rolleskift, eksport og import. Vælg en startdato i **Fra**, og bladr med **Forrige** og **Næste**. Hver linje viser **Tid**, **Handling**, **Entitet** og **Bruger**. Vælg en bruger for at åbne kontakten. Er entiteten en kontakt, en ydelse eller en lokation, kan du også vælge den og åbne den.
+Vælg tandhjulet, og vælg **Avanceret**. Her finder du sikkerhedskopien og loggen.
 
-![Loggen med tid, handling, entitet og bruger](admin-log)
+### Sikkerhedskopi
 
-## Sikkerhedskopi {#admin-advanced}
-
-Vælg tandhjulet, og vælg **Avanceret**. Her kan du hente organisationens sikkerhedskopi. Den rummer kun kommende bookinger.
+Du kan hente organisationens sikkerhedskopi. Den rummer kun kommende bookinger.
 
 1. Vælg **Download organisationens sikkerhedskopi** for at hente den.
 2. Vælg en fil i feltet **Gendan sikkerhedskopi** for at lægge en kopi tilbage. Et eksempel viser først, hvad der oprettes, matches og springes over.
@@ -62,3 +60,9 @@ Vælg tandhjulet, og vælg **Avanceret**. Her kan du hente organisationens sikke
 Eksisterende data bevares.
 
 ![Siden Avanceret med dialogen Gendan sikkerhedskopi, som viser en tabel over oprettede, matchede og oversprungne elementer, og knapperne Annuller og Gendan](admin-advanced)
+
+### Se hvem der har ændret hvad {#admin-log}
+
+Under **Log** ser du, hvem der har oprettet, ændret eller slettet hvad, også rolleskift, eksport og import. Vælg en startdato i **Fra**, og bladr med **Forrige** og **Næste**. Hver linje viser **Tid**, **Handling**, **Entitet** og **Bruger**. Vælg en bruger for at åbne kontakten. Er entiteten en kontakt, en ydelse eller en lokation, kan du også vælge den og åbne den.
+
+![Siden Avanceret med loggen: tid, handling, entitet og bruger](admin-log)
