@@ -1,7 +1,7 @@
 ---
 title: "Vilkår for brug af booqr"
 description: "Vilkår for udbydere og kunder på booqr: oprettelse, booking, afbestilling og rimelig brug."
-date: 2026-11-14
+date: 2027-01-02
 layout: "legal"
 draft: false
 ---

@@ -36,6 +36,8 @@ Hugo **extended** 0.165+. Own templates under `layouts/` — no external theme.
   "(åbner i nyt vindue)". The footer menu does this automatically for
   `https://` URLs.
 - Markdown `unsafe = false` — raw HTML in content is off; use templates.
+- **Changing the terms?** Bump `date:` in `content/terms.md` in the same
+  commit — it renders as the legal effective date ("Gældende fra …").
 
 ## Layout
 
