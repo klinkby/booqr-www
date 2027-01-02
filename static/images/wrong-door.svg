@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300">
+  <defs>
+    <radialGradient id="shadow">
+      <stop offset="0" stop-color="#4338ca" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#4338ca" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0e7ff"/>
+      <stop offset="1" stop-color="#a5b4fc"/>
+    </linearGradient>
+    <linearGradient id="room" x1="0" y1="0" x2="1" y2=".4">
+      <stop offset="0" stop-color="#312e81"/>
+      <stop offset=".8" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="light" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#a5b4fc" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#a5b4fc" stop-opacity=".04"/>
+    </linearGradient>
+    <linearGradient id="door" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="inset" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f46e5"/>
+      <stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+    <linearGradient id="knob" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fcd34d"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+    <radialGradient id="iris" cx=".45" cy=".4" r=".65">
+      <stop offset=".4" stop-color="#fffbeb"/>
+      <stop offset="1" stop-color="#fcd34d"/>
+    </radialGradient>
+    <g id="eye">
+      <ellipse rx="9" ry="11" fill="url(#iris)"/>
+      <ellipse cx="-.5" cy="1.5" rx="6" ry="7" fill="#1e1b4b"/>
+      <circle cx="-2.8" cy="-1.5" r="2.4" fill="#fff"/>
+      <circle cx="2" cy="4.5" r="1" fill="#fff"/>
+    </g>
+    <g id="pair">
+      <use href="#eye" x="-11"/>
+      <use href="#eye" x="11"/>
+    </g>
+  </defs>
+
+  <ellipse cx="160" cy="270" rx="140" ry="22" fill="url(#shadow)"/>
+
+  <!-- frame and dark room -->
+  <path fill="url(#frame)" d="M76 264V38q0-16 16-16h146q16 0 16 16v226z"/>
+  <path fill="url(#room)" d="M90 36h150v228H90z"/>
+  <path fill="#4338ca" opacity=".25" d="M90 230h150v34H90z"/>
+  <path fill="url(#light)" d="M160 264l18-34h44l18 34z"/>
+  <path stroke="#6366f1" stroke-opacity=".45" d="M90 230h150"/>
+
+  <!-- shy residents, drawn behind the door -->
+  <use href="#pair" transform="translate(208 150) scale(.95)"/>
+  <use href="#pair" transform="translate(216 78) scale(.6)"/>
+  <use href="#pair" transform="translate(200 215) scale(.7)"/>
+  <use href="#pair" transform="translate(178 110) scale(.75)"/>
+
+  <!-- door, hinged left and swung towards the viewer -->
+  <path fill="url(#door)" d="M90 36l70-16v264l-70-20z"/>
+  <path fill="#a5b4fc" d="M160 20l7 3v258l-7 3z"/>
+  <g fill="url(#inset)" stroke="#818cf8" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M102 54l40-7v92h-40z"/>
+    <path d="M102 162l40 2v92l-40-10z"/>
+  </g>
+  <ellipse cx="151" cy="160" rx="5" ry="6" fill="url(#knob)"/>
+  <circle cx="149.5" cy="158" r="1.6" fill="#fffbeb"/>
+</svg>
