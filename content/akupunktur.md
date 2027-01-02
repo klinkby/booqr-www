@@ -40,6 +40,6 @@ groups:
         title: "Dansk og engelsk"
         text: "Bookingsiden taler begge sprog, så også udenlandske klienter er godt hjulpet."
 cta_title: "Vil I have styr på klinikkens kalender?"
-cta_lead: "booqr er i lukket beta for et lille antal klinikker. Se, hvordan I kommer i gang."
+cta_lead: "Se, hvordan I kommer i gang med booqr."
 draft: false
 ---

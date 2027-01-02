@@ -3,7 +3,7 @@
 Static marketing site for booqr — a Hugo site deployed to GitHub Pages at
 [www.booqr.dk](https://www.booqr.dk/).
 
-A front page inviting therapists to the closed beta, plus legal pages, an app user
+A front page inviting therapists to get started, plus legal pages, an app user
 guide in three role pages (customer, employee, admin), and RFC 7807 problem-type explanations.
 
 ## Commands
