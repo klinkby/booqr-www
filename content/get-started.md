@@ -4,7 +4,7 @@ description: "Sådan kommer din klinik i gang med booqr: anmod om en invitation,
 layout: "get-started"
 hero_title: "Kom i gang med"
 hero_highlight: "booqr"
-hero_lead: "Fire trin fra invitation til første booking. booqr er i lukket beta, så vi tager et lille antal klinikker ind ad gangen."
+hero_lead: "Fire trin fra invitation til første booking."
 steps:
   - title: "Anmod om en invitation"
     text: "Skriv til os med klinikkens navn, CVR-nummer, og hvor mange behandlere I er. Så vender vi tilbage med en invitation."

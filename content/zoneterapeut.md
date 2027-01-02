@@ -37,6 +37,6 @@ groups:
         title: "Klientkartotek"
         text: "Find dine klienters oplysninger hurtigt — og book på vegne af den, der ringer."
 cta_title: "Klar til mere ro i hverdagen?"
-cta_lead: "booqr er i lukket beta for et lille antal klinikker. Se, hvordan du kommer i gang."
+cta_lead: "Se, hvordan du kommer i gang med booqr."
 draft: false
 ---

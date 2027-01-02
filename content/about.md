@@ -12,8 +12,6 @@ booqr åbnede for de første klinikker i 2026 og er skabt af Mads Klinkby, CVR-n
 
 Det er vores tredje generation af bookingsystemer, som vi har mere end 15 års erfaring med at drive. Det kan ses i vores [overvågning af tilgængelighed](https://stats.uptimerobot.com/icVHn7BsVj).
 
-Indtil videre er booqr i lukket beta, hvilket betyder, at vi kun tager et lille antal klinikker ind.
-
 ## Det tror vi på
 
 Enkelhed

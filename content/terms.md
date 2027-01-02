@@ -164,11 +164,9 @@ Overtræder du reglerne, kan vi give en advarsel, begrænse din adgang, annuller
 
 ## 5. Generelle bestemmelser
 
-### 5.1 Drift, ændringer og beta
+### 5.1 Drift og ændringer
 
 Vi kan midlertidigt lukke for hele eller dele af platformen ved vedligeholdelse, sikkerhedshændelser eller mistanke om misbrug. Vi kan tilføje, ændre eller fjerne funktioner. Fjerner vi en væsentlig funktion fra et betalt abonnement, varsler vi det mindst 30 dage før.
-
-Så længe platformen eller en funktion er betegnet som beta, stilles den til rådighed til afprøvning. Den kan indeholde fejl og kan ændres eller lukkes med kort varsel.
 
 ### 5.2 Rettigheder
 

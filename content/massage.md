@@ -40,6 +40,6 @@ groups:
         title: "Dine data er dine"
         text: "Hent dine klientdata når som helst. Ingen lock-in."
 cta_title: "Klar til at fylde kalenderen?"
-cta_lead: "booqr er i lukket beta for et lille antal klinikker. Se, hvordan du kommer i gang."
+cta_lead: "Se, hvordan du kommer i gang med booqr."
 draft: false
 ---

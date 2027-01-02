@@ -1,6 +1,6 @@
 ---
 title: "booqr"
-description: "Online booking til akupunktører, zoneterapeuter, massører og andre behandlere. Hurtig, moderne og sikker — med servere i Norden. Nu i lukket beta."
+description: "Online booking til akupunktører, zoneterapeuter, massører og andre behandlere. Hurtig, moderne og sikker — med servere i Norden."
 hero_title: "Online booking til behandlere —"
 hero_highlight: "enkelt, hurtigt og sikkert"
 hero_lead: "booqr giver din klinik en moderne bookingside, hvor klienterne selv finder en ledig tid døgnet rundt — og dig et roligt overblik over kalenderen."
@@ -8,7 +8,7 @@ hero_lead: "booqr giver din klinik en moderne bookingside, hvor klienterne selv 
 hero_image: "images/hero-clinic.webp"
 hero_image_alt: "En behandler giver en afslappet klient akupunktur på briksen"
 invite_email: "m@booqr.dk"
-invite_subject: "Invitation til booqr-betaen"
+invite_subject: "Invitation til booqr"
 # Shown as plain text above the h1; the price page is linked only from /get-started/.
 price_note: "Introduktionspris: kr 99,-"
 # Feature groups, rendered as alternating image/text rows. `nav` puts the
@@ -72,7 +72,7 @@ trust:
 price_nav: "Priser"
 price_title: "Én pris. Ingen overraskelser."
 price_lead: "Lige nu introduktionspris: 99 kr. ekskl. moms pr. bruger pr. måned. Dine klienter booker altid gratis. Ingen binding og ingen skjulte gebyrer."
-cta_title: "Vil du være med i betaen?"
-cta_lead: "booqr er i lukket beta for et lille antal klinikker. Se, hvordan du kommer i gang."
+cta_title: "Klar til at komme i gang?"
+cta_lead: "Se, hvordan din klinik kommer i gang med booqr."
 draft: false
 ---

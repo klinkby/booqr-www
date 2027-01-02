@@ -5,7 +5,7 @@ layout: "contact"
 eyebrow: "Kontakt"
 hero_title: "Kontakt"
 hero_highlight: "booqr"
-lead: "Spørgsmål om booqr, betaen eller dit abonnement? Skriv til os — så vender vi tilbage."
+lead: "Spørgsmål om booqr eller dit abonnement? Skriv til os — så vender vi tilbage."
 status_url: "https://stats.uptimerobot.com/icVHn7BsVj"
 help_title: "Hvem skal du kontakte?"
 help:
@@ -17,6 +17,6 @@ help:
     text: "Se først [driftstatus](https://stats.uptimerobot.com/icVHn7BsVj). Skriv derefter til os, hvad du gjorde, og hvad der skete — gerne med et skærmbillede."
   - icon: "rocket-launch"
     title: "Vil din klinik i gang?"
-    text: "booqr er i lukket beta. Se, hvordan din klinik [kommer i gang](/get-started/)."
+    text: "Se, hvordan din klinik [kommer i gang](/get-started/)."
 draft: false
 ---
